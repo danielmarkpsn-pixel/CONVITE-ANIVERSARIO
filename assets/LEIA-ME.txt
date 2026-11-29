@@ -1,0 +1,2 @@
+Coloque aqui imagens e áudio para os quais você possua autorização de uso.
+Para música, coloque um arquivo chamado musica.mp3 e use assets/musica.mp3 no painel.
