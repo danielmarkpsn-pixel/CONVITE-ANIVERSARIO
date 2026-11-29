@@ -5,14 +5,11 @@ window.CONVITE_CONFIG = {
   "horario": "",
   "local": "",
   "endereco": "",
-  "mensagem": "Você faz parte de um sonho muito especial. Venha celebrar comigo uma noite mágica e inesquecível!",
+  "mensagem": "É com imensa alegria que convido você para meu aniversário de 15 anos",
   "whatsapp": "",
   "mensagemWhatsapp": "Olá! Confirmo minha presença na festa de 15 anos.",
   "mapa": "",
-  "instagram": "",
-  "presentesLink": "",
-  "presentesTexto": "",
   "manual": "",
-  "pixLink": "",
+  "pixQr": "",
   "musica": ""
 };
