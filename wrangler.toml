@@ -1,0 +1,6 @@
+name = "convite-aniversario"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "./public"
+[vars]
+ASAAS_BASE_URL = "https://api-sandbox.asaas.com/v3"
+# Após criar o D1, configure o binding DB no painel Cloudflare Pages.
