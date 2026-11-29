@@ -4,3 +4,8 @@ pages_build_output_dir = "./public"
 [vars]
 ASAAS_BASE_URL = "https://api-sandbox.asaas.com/v3"
 # Após criar o D1, configure o binding DB no painel Cloudflare Pages.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "convite-aniversario-db"
+database_id = "594b52c1-2598-4e4a-9dbb-2420fd767ee1"
