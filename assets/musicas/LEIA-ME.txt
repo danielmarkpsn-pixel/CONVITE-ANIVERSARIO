@@ -1,0 +1,1 @@
+Pasta reservada para músicas adicionais. Preserve musica.mp3 no local atual.
