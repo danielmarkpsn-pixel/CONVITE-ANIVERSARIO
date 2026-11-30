@@ -25,3 +25,15 @@ body{background:#031711}main{max-width:620px;margin:auto;box-shadow:0 0 80px #00
 .invitation .farewell{margin-bottom:12px}
 .invitation-body:before,.invitation-body:after{content:"";position:absolute;left:0;right:0;height:var(--seam);pointer-events:none;background:radial-gradient(circle at 8% 45%,#ffe4a4aa 0 1px,transparent 4px),radial-gradient(circle at 91% 60%,#ffe4a4aa 0 1px,transparent 4px)}
 .invitation-body:before{top:0}.invitation-body:after{bottom:0}
+
+/* Assinatura real da debutante */
+.royal-title{position:relative;padding:8px 0 12px;isolation:isolate;background:radial-gradient(ellipse at center,#d9b65c18,transparent 70%)}
+.royal-crown{line-height:0;filter:drop-shadow(0 0 9px #f4cf6870)}
+.invitation .royal-title #name{font:clamp(3.8rem,15vw,6.6rem)/1.25 'Great Vibes',cursive;margin:0;padding:0 .12em .06em;overflow-wrap:normal}
+.invitation .royal-title .years{margin:0;font:700 clamp(5rem,19vw,8rem)/.95 'Cormorant Garamond',serif}
+.invitation .royal-title .years small{font:clamp(2.2rem,8vw,3.4rem)/1.15 'Great Vibes',cursive;margin-top:4px}
+@supports (background-clip:text) or (-webkit-background-clip:text){.invitation .royal-title #name,.invitation .royal-title .years span,.invitation .royal-title .years small{background:linear-gradient(175deg,#fff6cf 4%,#e8c16a 30%,#a96d22 49%,#fff0a9 53%,#d9a746 75%,#fbe6a4 96%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 1px #47280c) drop-shadow(0 0 8px #f4c95b55)}}
+.royal-flourish{color:#e7c67a;letter-spacing:.12em;margin-top:14px}
+.royal-title:before,.royal-title:after{content:"✦";position:absolute;color:#fff0b1;font-size:18px;text-shadow:0 0 12px #ffe18a;pointer-events:none;animation:royalSpark 3s ease-in-out infinite alternate}
+.royal-title:before{left:5%;top:32%}.royal-title:after{right:5%;top:55%;animation-delay:1s}
+@keyframes royalSpark{from{opacity:.35;transform:scale(.75)}to{opacity:1;transform:scale(1.15)}}
